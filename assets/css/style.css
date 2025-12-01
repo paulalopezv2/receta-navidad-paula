@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #fffafc;
+}
+
+.hero {
+    background: linear-gradient(135deg, #ff9dcc, #ffd6e9);
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+    border-radius: 0 0 40px 40px;
+}
+
+.sub {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    color: #d85fa7;
+}
+
+.card h2 {
+    color: #d85fa7;
+    margin-top: 20px;
+}
+
+ul, ol {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
